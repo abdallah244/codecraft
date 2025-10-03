@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft - Master Programming</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="logo-loader">
+                <div class="code-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h2 class="logo-text">CodeCraft</h2>
+            </div>
+            <div class="loading-animation">
+                <div class="loader">
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                    <div class="loader-square"></div>
+                </div>
+            </div>
+            <p class="loading-text">Initializing Development Environment</p>
+            <div class="loading-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <span class="logo-text">CodeCraft</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <div class="nav-buttons">
+                    <div class="user-welcome" id="userWelcome" style="display: none;">
+                        <i class="fas fa-user"></i>
+                        <span id="userName">User</span>
+                    </div>
+                    <button class="btn-login" id="loginBtn">Login</button>
+                    <button class="btn-primary" id="signupBtn">Get Started</button>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="hero-badge">
+                    <span>🚀 New: AI-Powered Learning</span>
+                </div>
+                <h1 class="hero-title">
+                    Master <span class="gradient-text typed-text"></span> with CodeCraft
+                </h1>
+                <p class="hero-description">
+                    Transform your career with our immersive programming courses. Learn from industry experts, build real-world projects, and join a community of 100,000+ developers.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">120+</span>
+                        <span class="stat-label">Courses</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn-hero-primary" id="exploreCoursesBtn">
+                        Explore Courses <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-hero-secondary" id="watchDemoBtn">
+                        <i class="fas fa-play"></i> Watch Demo
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-aos="fade-left">
+                <div class="code-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">developer@codecraft:~</span>
+                    </div>
+                    <div class="terminal-content">
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">npm create project</span>
+                        </div>
+                        <div class="terminal-line output">
+                            <span>🚀 Initializing your development journey...</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">git commit -m "First success"</span>
+                        </div>
+                        <div class="terminal-line output success">
+                            <span>✅ Congratulations! You're now a CodeCraft developer!</span>
+                        </div>
+                        <div class="terminal-cursor"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Why Developers Choose CodeCraft</h2>
+                <p class="section-subtitle">Experience the next generation of programming education</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="feature-title">AI-Powered Mentorship</h3>
+                    <p class="feature-description">
+                        Get personalized guidance from our AI mentor that adapts to your learning style and progress.
+                    </p>
+                    <button class="feature-link" data-feature="ai-mentor">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="feature-title">Real-World Projects</h3>
+                    <p class="feature-description">
+                        Build portfolio-worthy projects that solve actual problems and impress employers.
+                    </p>
+                    <button class="feature-link" data-feature="projects">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="feature-title">Career Acceleration</h3>
+                    <p class="feature-description">
+                        Our career services help you land your dream job with interview prep and direct company connections.
+                    </p>
+                    <button class="feature-link" data-feature="career">
+                        Career Paths <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Courses</h2>
+                <p class="section-subtitle">Master in-demand technologies with project-based learning</p>
+            </div>
+            
+            <div class="courses-swiper-container">
+                <div class="swiper courses-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Course 1 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge trending">Trending</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-js-square"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Advanced JavaScript</h3>
+                                    <p class="course-description">
+                                        Master modern JavaScript with ES6+, async/await, and advanced patterns.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 12 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Advanced
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$149</span>
+                                            <span class="price-original">$199</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="javascript">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 2 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge popular">Popular</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Python & AI Mastery</h3>
+                                    <p class="course-description">
+                                        Build AI applications with Python, TensorFlow, and machine learning.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 16 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Intermediate
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$179</span>
+                                            <span class="price-original">$229</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="python">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 3 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge new">New</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">React Pro</h3>
+                                    <p class="course-description">
+                                        Build modern web applications with React, Redux, and advanced hooks.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 10 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Intermediate
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$129</span>
+                                            <span class="price-original">$169</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="react">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 4 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge trending">Hot</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-vuejs"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Vue.js Complete Guide</h3>
+                                    <p class="course-description">
+                                        Learn Vue.js from basics to advanced concepts with real projects.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 8 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Beginner
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$119</span>
+                                            <span class="price-original">$159</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="vue">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 5 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge popular">Bestseller</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-node-js"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Node.js Backend Mastery</h3>
+                                    <p class="course-description">
+                                        Build scalable backend systems with Node.js, Express, and MongoDB.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 14 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Intermediate
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$159</span>
+                                            <span class="price-original">$209</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="node">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 6 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge new">Just Added</div>
+                                    <div class="course-image">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">SQL & Database Design</h3>
+                                    <p class="course-description">
+                                        Master SQL queries, database design, and optimization techniques.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 6 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Beginner
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$99</span>
+                                            <span class="price-original">$129</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="sql">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 7 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge trending">Trending</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-aws"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">AWS Cloud Practitioner</h3>
+                                    <p class="course-description">
+                                        Learn AWS services and prepare for the Cloud Practitioner certification.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 8 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Intermediate
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$189</span>
+                                            <span class="price-original">$249</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="aws">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 8 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge popular">Popular</div>
+                                    <div class="course-image">
+                                        <i class="fab fa-docker"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Docker & Kubernetes</h3>
+                                    <p class="course-description">
+                                        Containerize applications and manage them with Kubernetes.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 7 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Advanced
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$139</span>
+                                            <span class="price-original">$179</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="docker">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 9 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge new">New</div>
+                                    <div class="course-image">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">React Native Mobile Dev</h3>
+                                    <p class="course-description">
+                                        Build cross-platform mobile apps with React Native and Expo.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 10 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Intermediate
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$149</span>
+                                            <span class="price-original">$199</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="react-native">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Course 10 -->
+                        <div class="swiper-slide">
+                            <div class="course-card">
+                                <div class="course-header">
+                                    <div class="course-badge trending">Hot</div>
+                                    <div class="course-image">
+                                        <i class="fas fa-robot"></i>
+                                    </div>
+                                </div>
+                                <div class="course-content">
+                                    <h3 class="course-title">Machine Learning Fundamentals</h3>
+                                    <p class="course-description">
+                                        Introduction to ML algorithms and practical implementation with Python.
+                                    </p>
+                                    <div class="course-meta">
+                                        <span class="meta-item">
+                                            <i class="fas fa-clock"></i> 12 weeks
+                                        </span>
+                                        <span class="meta-item">
+                                            <i class="fas fa-signal"></i> Advanced
+                                        </span>
+                                    </div>
+                                    <div class="course-footer">
+                                        <div class="course-price">
+                                            <span class="price-current">$199</span>
+                                            <span class="price-original">$259</span>
+                                        </div>
+                                        <button class="btn-enroll" data-course="ml">Enroll Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-pagination"></div>
+                    
+                    <div class="swiper-button-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </div>
+                    <div class="swiper-button-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-cta" data-aos="fade-up">
+                <button class="btn-view-all" id="viewAllCoursesBtn">
+                    View All Courses <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the plan that works best for your learning journey</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Starter</h3>
+                        <div class="pricing-price">
+                            <span class="price">$29</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Access to basic courses</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Community support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Weekly coding challenges</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Project reviews</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Career services</span>
+                        </div>
+                    </div>
+                    <button class="btn-pricing" data-plan="starter">Get Started</button>
+                </div>
+                
+                <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Pro</h3>
+                        <div class="pricing-price">
+                            <span class="price">$79</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>All starter features</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>All courses unlocked</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Project reviews & feedback</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Certificate of completion</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Basic career support</span>
+                        </div>
+                    </div>
+                    <button class="btn-pricing featured" data-plan="pro">Get Started</button>
+                </div>
+                
+                <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Enterprise</h3>
+                        <div class="pricing-price">
+                            <span class="price">$149</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>All pro features</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>1-on-1 mentorship</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Custom learning path</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Job guarantee program</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Direct company introductions</span>
+                        </div>
+                    </div>
+                    <button class="btn-pricing" data-plan="enterprise">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Hear from our students who transformed their careers</p>
+            </div>
+            
+            <div class="swiper testimonials-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "CodeCraft completely changed my career trajectory. I went from a non-tech background to a full-stack developer at Google in just 9 months!"
+                                </p>
+                                <div class="testimonial-author">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Chen" class="author-avatar">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Sarah Chen</h4>
+                                        <p class="author-role">Software Engineer @ Google</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "The project-based approach helped me build a portfolio that impressed every interviewer. I received 3 job offers within 2 weeks of completing the course."
+                                </p>
+                                <div class="testimonial-author">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Marcus Johnson" class="author-avatar">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Marcus Johnson</h4>
+                                        <p class="author-role">Frontend Developer @ Shopify</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">
+                                    "As a self-taught developer, I was missing structure. CodeCraft provided the guidance I needed to fill knowledge gaps and advance to senior level."
+                                </p>
+                                <div class="testimonial-author">
+                                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena Rodriguez" class="author-avatar">
+                                    <div class="author-info">
+                                        <h4 class="author-name">Elena Rodriguez</h4>
+                                        <p class="author-role">Senior Developer @ Microsoft</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Start Your Coding Journey Today</h2>
+                <p class="cta-description">
+                    Join 50,000+ developers who accelerated their careers with CodeCraft. No prior experience required.
+                </p>
+                <div class="cta-actions">
+                    <button class="btn-cta-primary" id="ctaSignupBtn">
+                        Get Started Free <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-cta-secondary" id="scheduleCallBtn">
+                        <i class="fas fa-calendar"></i> Schedule a Call
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-code"></i>
+                        <span>CodeCraft</span>
+                    </div>
+                    <p class="footer-description">
+                        Transforming aspiring developers into industry-ready professionals through immersive learning experiences.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" data-social="twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" data-social="linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" data-social="github"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link" data-social="youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Platform</h4>
+                        <a href="#courses" class="footer-link">Browse Courses</a>
+                        <a href="#" class="footer-link" data-page="learning-paths">Learning Paths</a>
+                        <a href="#" class="footer-link" data-page="career-services">Career Services</a>
+                        <a href="#" class="footer-link" data-page="challenges">Code Challenges</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Company</h4>
+                        <a href="#" class="footer-link" data-page="about">About Us</a>
+                        <a href="#" class="footer-link" data-page="careers">Careers</a>
+                        <a href="#" class="footer-link" data-page="blog">Blog</a>
+                        <a href="#" class="footer-link" data-page="press">Press</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Support</h4>
+                        <a href="#" class="footer-link" data-page="help">Help Center</a>
+                        <a href="#" class="footer-link" data-page="contact">Contact Us</a>
+                        <a href="#" class="footer-link" data-page="status">System Status</a>
+                        <a href="#" class="footer-link" data-page="report">Report Issue</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 CodeCraft_Abdallah Hany. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#" class="footer-link" data-page="privacy">Privacy Policy</a>
+                    <a href="#" class="footer-link" data-page="terms">Terms of Service</a>
+                    <a href="#" class="footer-link" data-page="cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Welcome to CodeCraft</h3>
+                <button class="modal-close" id="closeLoginModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="name-form-container">
+                    <p class="form-description">Enter your name to get started:</p>
+                    <form class="name-form" id="nameForm">
+                        <div class="form-group">
+                            <input type="text" id="userNameInput" placeholder="Enter your full name" required>
+                        </div>
+                        <button type="submit" class="btn-auth">
+                            Continue <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="courseModal" class="modal">
+        <div class="modal-content course-modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="courseModalTitle">Course Enrollment</h3>
+                <button class="modal-close" id="closeCourseModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="course-modal-content">
+                    <div class="course-modal-info">
+                        <h4 id="selectedCourseName">Advanced JavaScript</h4>
+                        <p id="selectedCourseDescription">Master modern JavaScript with ES6+, async/await, and advanced patterns.</p>
+                        <div class="course-modal-details">
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <span id="courseDuration">12 weeks</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-signal"></i>
+                                <span id="courseLevel">Advanced</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-users"></i>
+                                <span id="courseStudents">2,400+ students</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-modal-pricing">
+                        <div class="pricing-header">
+                            <span class="pricing-label">One-time Payment</span>
+                            <div class="pricing-amount">
+                                <span class="price" id="coursePrice">$149</span>
+                                <span class="price-original" id="courseOriginalPrice">$199</span>
+                            </div>
+                        </div>
+                        <button class="btn-enroll-now" id="finalEnrollBtn">Enroll Now</button>
+                        <div class="payment-options">
+                            <p>or 3 monthly payments of <strong>$59</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="videoModal" class="modal">
+    <div class="modal-content video-modal">
+        <div class="modal-header">
+            <h3 class="modal-title">See CodeCraft in Action</h3>
+            <button class="modal-close" id="closeVideoModal">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <div class="video-container">
+                <iframe 
+                    id="demoVideo"
+                    src="/Untitled_Project.mp4"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h4>Welcome to CodeCraft Platform</h4>
+                <p>See how our interactive learning platform helps you master programming through hands-on projects, AI mentorship, and real-world challenges.</p>
+                <div class="video-features">
+                    <div class="video-feature">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Interactive Coding Environment</span>
+                    </div>
+                    <div class="video-feature">
+                        <i class="fas fa-robot"></i>
+                        <span>AI-Powered Code Review</span>
+                    </div>
+                    <div class="video-feature">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Real Project Building</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div id="featureModal" class="modal">
+        <div class="modal-content feature-modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="featureModalTitle">Feature Details</h3>
+                <button class="modal-close" id="closeFeatureModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="feature-modal-content" id="featureModalContent">
+                    <!-- Content will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
